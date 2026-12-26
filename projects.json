@@ -1,0 +1,285 @@
+[
+  {
+    "name": "uConfig",
+    "repo": "https://github.com/Robotips/uConfig",
+    "license": "GPL-3.0",
+    "category": "01-pinouts-and-docs",
+    "hardware": [],
+    "language": "C++",
+    "summary_tr": "PDF datasheet dosyalarından pin numarası ve etiketlerini çıkarır, sonucu KiCad kütüphanesi olarak kaydeder.",
+    "verified": true,
+    "notes": "Son push: 2026-02-24. PDF ayrıştırma için Poppler kullanır. Donanım: Belirtilmemiş."
+  },
+  {
+    "name": "Classic Repair Toolbox",
+    "repo": "https://github.com/HovKlan-DH/Classic-Repair-Toolbox",
+    "license": "GPL-3.0",
+    "category": "01-pinouts-and-docs",
+    "hardware": [
+      "Commodore Plus/4",
+      "Commodore VIC-20",
+      "Amstrad",
+      "ZX Spectrum"
+    ],
+    "language": "C#",
+    "summary_tr": "Eski bilgisayarların onarımı için şema, çip pinout'u, datasheet ve osiloskop görüntülerini gösteren masaüstü uygulaması.",
+    "verified": true,
+    "notes": "Son push: 2026-12-23. Windows, macOS ve Linux destekler. Donanım listesi kısmidir; kullanıcı kendi donanım verisini ekleyebilir."
+  },
+  {
+    "name": "ESP32 Bit Pirate",
+    "repo": "https://github.com/geo-tp/ESP32-Bit-Pirate",
+    "license": "MIT",
+    "category": "02-uart-i2c-spi-tools",
+    "hardware": [
+      "M5 Cardputer",
+      "M5 Cardputer ADV",
+      "M5 AtomS3 Lite",
+      "M5 StampS3",
+      "M5 Stick S3",
+      "LILYGO T-Display",
+      "LILYGO T-Embed",
+      "LILYGO T-Embed CC1101"
+    ],
+    "language": "C++",
+    "summary_tr": "I2C, UART, SPI ve 1-Wire hatlarını dinleyen ve bu hatlara veri gönderen ESP32 firmware'i; seri terminal veya web CLI ile kullanılır.",
+    "verified": true,
+    "notes": "Son push: 2026-12-26. JTAG/SWD taraması ile SPI EEPROM ve flash işlemleri README'de listelenir. Donanım listesi kısmidir."
+  },
+  {
+    "name": "Bus Pirate 5 Firmware",
+    "repo": "https://github.com/DangerousPrototypes/BusPirate5-firmware",
+    "license": "MIT",
+    "category": "02-uart-i2c-spi-tools",
+    "hardware": [
+      "Bus Pirate 5",
+      "Bus Pirate 6",
+      "RP2040",
+      "RP2350"
+    ],
+    "language": "C",
+    "summary_tr": "Bus Pirate 5 ve 6 için firmware; terminal komutlarıyla 1-Wire, I2C, SPI, UART ve MIDI üzerinden çiplerle haberleşir.",
+    "verified": true,
+    "notes": "Son push: 2026-12-22. README, 1.2-5 V aralığında 8 IO pini ve pinlerde analog voltaj ölçümü belirtir."
+  },
+  {
+    "name": "tio",
+    "repo": "https://github.com/tio/tio",
+    "license": "GPL-2.0-or-later",
+    "category": "02-uart-i2c-spi-tools",
+    "hardware": [
+      "Seri TTY cihazları"
+    ],
+    "language": "C",
+    "summary_tr": "Seri TTY cihazlarına bağlanmak için komut satırı aracı; zaman damgası, hex modu, dosyaya kayıt ve RS-485 modu içerir.",
+    "verified": true,
+    "notes": "Son push: 2026-01-22. X-modem ve Y-modem ile dosya gönderimini destekler. GitHub lisansı otomatik tanımıyor; LICENSE metni GPLv2+ belirtir."
+  },
+  {
+    "name": "DirtyJTAG",
+    "repo": "https://github.com/dirtyjtag/DirtyJTAG",
+    "license": "MIT",
+    "category": "02-uart-i2c-spi-tools",
+    "hardware": [
+      "STM32F101",
+      "STM32F103",
+      "Blue Pill",
+      "ST-Link v2 klonları",
+      "Olimex STM32-H103",
+      "Raspberry Pi Pico",
+      "Tang Nano 20k"
+    ],
+    "language": "C",
+    "summary_tr": "ST-Link klonlarını ve STM32 geliştirme kartlarını JTAG adaptörüne dönüştüren firmware.",
+    "verified": true,
+    "notes": "Son push: 2026-10-10. UrJTAG ve openFPGALoader destekler; OpenOCD desteği harici bir fork üzerindendir. RP2040 ve BL616 sürümleri port olarak belirtilir."
+  },
+  {
+    "name": "JTAG Boundary Scanner",
+    "repo": "https://github.com/viveris/jtag-boundary-scanner",
+    "license": "GPL-3.0",
+    "category": "02-uart-i2c-spi-tools",
+    "hardware": [
+      "FTDI FT2232H tabanlı JTAG probları",
+      "J-Link",
+      "Paralel port JTAG probları"
+    ],
+    "language": "C",
+    "summary_tr": "JTAG arayüzlü elektronik kartlarda hata ayıklama ve test yapan boundary-scan yazılımı.",
+    "verified": true,
+    "notes": "Son push: 2026-09-20. BSDL dosyalarını destekler, JTAG üzerinden I2C ve SPI emülasyonu yapar. J-Link için JLinkARM.dll dosyasının ayrıca kopyalanması gerekir."
+  },
+  {
+    "name": "flashrom",
+    "repo": "https://github.com/flashrom/flashrom",
+    "license": "GPL-2.0",
+    "category": "03-bios-and-firmware",
+    "hardware": [
+      "SPI flash",
+      "LPC flash",
+      "FWH flash",
+      "Paralel flash"
+    ],
+    "language": "C",
+    "summary_tr": "Flash çiplerini algılar, okur, yazar, doğrular ve siler; BIOS/EFI/coreboot imajlarını yazmakta kullanılır.",
+    "verified": true,
+    "notes": "Son push: 2026-12-23. README, dizüstü bilgisayarlarda kullanılmaması konusunda uyarır ve yazmadan önce yedek alınmasını ister."
+  },
+  {
+    "name": "IMSProg",
+    "repo": "https://github.com/bigbigmdm/IMSProg",
+    "license": "GPL-3.0",
+    "category": "03-bios-and-firmware",
+    "hardware": [
+      "CH341A",
+      "CH347T",
+      "FT232H",
+      "24xxx EEPROM",
+      "25xxx flash",
+      "93xxx EEPROM"
+    ],
+    "language": "C++",
+    "summary_tr": "I2C, MicroWire ve SPI EEPROM/flash çiplerini okuyup yazan programlayıcı yazılımı.",
+    "verified": true,
+    "notes": "Son push: 2026-12-21. Çip veritabanı düzenleyicisi ve veritabanı güncelleme aracı içerir."
+  },
+  {
+    "name": "UEFITool",
+    "repo": "https://github.com/LongSoft/UEFITool",
+    "license": "BSD-2-Clause",
+    "category": "03-bios-and-firmware",
+    "hardware": [],
+    "language": "C++",
+    "summary_tr": "UEFI firmware imajlarını ağaç yapısına ayrıştıran, bütünlüğünü doğrulayan görüntüleyici ve düzenleyici.",
+    "verified": true,
+    "notes": "Son push: 2026-12-26. C++/Qt ile yazılmıştır. Donanım: Belirtilmemiş."
+  },
+  {
+    "name": "Binwalk",
+    "repo": "https://github.com/ReFirmLabs/binwalk",
+    "license": "MIT",
+    "category": "03-bios-and-firmware",
+    "hardware": [],
+    "language": "Rust",
+    "summary_tr": "Firmware ve diğer dosyaların içine gömülü dosya ve verileri tanımlar, istenirse çıkarır; entropi analizi yapar.",
+    "verified": true,
+    "notes": "Son push: 2026-08-11. v3 sürümü Rust ile yeniden yazılmıştır. Docker imajı veya Rust paket yöneticisi ile kurulabilir. Donanım: Belirtilmemiş."
+  },
+  {
+    "name": "CHIPSEC",
+    "repo": "https://github.com/chipsec/chipsec",
+    "license": "GPL-2.0",
+    "category": "03-bios-and-firmware",
+    "hardware": [
+      "PC platformları"
+    ],
+    "language": "Python",
+    "summary_tr": "PC donanımı, BIOS/UEFI firmware'i ve platform bileşenlerinin güvenliğini analiz eden çerçeve.",
+    "verified": true,
+    "notes": "Son push: 2026-12-22. Eski Intel platformları için chipsec1 dalı kullanılır. README, kullanımdan önce WARNING.txt dosyasının okunmasını ister."
+  },
+  {
+    "name": "OpenBoardView",
+    "repo": "https://github.com/OpenBoardView/OpenBoardView",
+    "license": "MIT",
+    "category": "04-pcb-and-kicad",
+    "hardware": [],
+    "language": "C",
+    "summary_tr": ".brd boardview dosyalarını görüntüleyen yazılım; arama ve kart bazında not ekleme içerir.",
+    "verified": true,
+    "notes": "Son push: 2026-09-05. GitHub lisansı otomatik tanımıyor; LICENSE metni MIT'tir. Donanım: Belirtilmemiş."
+  },
+  {
+    "name": "Interactive HTML BOM",
+    "repo": "https://github.com/openscopeproject/InteractiveHtmlBom",
+    "license": "MIT",
+    "category": "04-pcb-and-kicad",
+    "hardware": [],
+    "language": "Python",
+    "summary_tr": "Malzeme listesini PCB üzerindeki komponent konumlarıyla eşleştiren etkileşimli HTML çıktısı üretir.",
+    "verified": true,
+    "notes": "Son push: 2026-12-20. KiCad, EasyEDA, Eagle, Fusion360 ve Allegro destekler. Donanım: Belirtilmemiş."
+  },
+  {
+    "name": "KiKit",
+    "repo": "https://github.com/yaqwsx/KiKit",
+    "license": "MIT",
+    "category": "04-pcb-and-kicad",
+    "hardware": [],
+    "language": "Python",
+    "summary_tr": "KiCad için panelizasyon ve üretim verisi dışa aktarma işlemlerini otomatikleştiren kütüphane, eklenti ve CLI aracı.",
+    "verified": true,
+    "notes": "Son push: 2026-12-26. Donanım: Belirtilmemiş."
+  },
+  {
+    "name": "Gerbv",
+    "repo": "https://github.com/gerbv/gerbv",
+    "license": "GPL-2.0",
+    "category": "04-pcb-and-kicad",
+    "hardware": [],
+    "language": "C",
+    "summary_tr": "Gerber RS-274X, Excellon delik ve CSV pick-and-place dosyalarını görüntüler.",
+    "verified": true,
+    "notes": "Son push: 2026-12-23. RS-274D dosyaları desteklenmez. Donanım: Belirtilmemiş."
+  },
+  {
+    "name": "MultiSpeedI2CScanner",
+    "repo": "https://github.com/RobTillaart/MultiSpeedI2CScanner",
+    "license": "MIT",
+    "category": "05-mcu-test-scripts",
+    "hardware": [
+      "Arduino UNO",
+      "ESP32"
+    ],
+    "language": "C++",
+    "summary_tr": "I2C adreslerini farklı hat hızlarında tarayan ve hangi adresin hangi hızda yanıt verdiğini gösteren menülü tarayıcı.",
+    "verified": true,
+    "notes": "Son push: 2026-01-16. Donanım listesi, README'de test edildiği belirtilen kartlardır."
+  },
+  {
+    "name": "I2C_SCANNER",
+    "repo": "https://github.com/RobTillaart/I2C_SCANNER",
+    "license": "MIT",
+    "category": "05-mcu-test-scripts",
+    "hardware": [
+      "Arduino UNO",
+      "ESP32"
+    ],
+    "language": "C++",
+    "summary_tr": "I2C hattındaki cihazların bağlantısını inceleyen tarayıcılar yazmak için Arduino kütüphanesi.",
+    "verified": true,
+    "notes": "Son push: 2026-06-02. Hat frekansı ayarlanabilir. Donanım listesi, README'de test edildiği belirtilen kartlardan alınmıştır."
+  },
+  {
+    "name": "OpenHantek6022",
+    "repo": "https://github.com/OpenHantek/OpenHantek6022",
+    "license": "GPL-3.0",
+    "category": "06-bench-utilities",
+    "hardware": [
+      "Hantek 6022BE",
+      "Hantek 6022BL",
+      "Voltcraft DSO-2020",
+      "SainSmart DDS120"
+    ],
+    "language": "C++",
+    "summary_tr": "Hantek 6022 ve uyumlu 2 kanallı USB osiloskoplar için voltaj ve spektrum görünümü sunan yazılım.",
+    "verified": true,
+    "notes": "Son push: 2026-12-08. Tam desteklenen işletim sistemi Linux'tur; Windows sürümü çoğunlukla, macOS sürümü tamamen test edilmemiştir."
+  },
+  {
+    "name": "SmuView",
+    "repo": "https://github.com/knarfS/smuview",
+    "license": "GPL-3.0-or-later",
+    "category": "06-bench-utilities",
+    "hardware": [
+      "Güç kaynakları",
+      "Elektronik yükler",
+      "Multimetreler",
+      "LCR metreler"
+    ],
+    "language": "C++",
+    "summary_tr": "sigrok sürücülerini kullanarak laboratuvar cihazlarını kontrol eden, ölçümleri görselleştiren ve kaydeden arayüz.",
+    "verified": true,
+    "notes": "Son push: 2026-12-09. SmuScript ile Python betikleri çalıştırır. Osiloskoplarda yalnızca cihaz kontrolü vardır, veri alımı yoktur."
+  }
+]
